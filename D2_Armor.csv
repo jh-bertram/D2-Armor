@@ -1,0 +1,46 @@
+﻿Type,Weight,Minimum Defense,Maximum Defense,Strength Req,Durability,Level Req,Max Sockets
+Quilted Armor,Light,8,11,12,20,1,2
+Leather Armor,Light,14,17,15,24,1,2
+Hard Leather Armor,Light,21,24,20,28,1,2
+Studded Leather,Light,32,35,27,32,1,2
+Ring Mail,Medium,45,48,36,26,1,3
+Scale Mail,Heavy,57,60,44,36,1,2
+Chain Mail,Medium,72,75,48,45,1,2
+Breast Plate,Light,65,68,30,50,1,3
+Splint Mail,Medium,90,95,51,30,1,2
+Plate Mail,Heavy,108,116,65,60,1,2
+Field Plate,Medium,101,105,55,48,1,2
+Gothic Plate,Medium,128,135,70,55,1,4
+Light Plate,Light,90,107,41,60,1,3
+Full Plate Mail,Heavy,150,161,80,70,1,4
+Ancient Armor,Medium,218,233,100,60,1,4
+Ghost Armor,Light,102,117,38,20,22,2
+Serpintskin Armor,Light,111,126,43,24,24,2
+Demonhide Armor,Light,122,136,50,28,25,2
+Trellised Armor,Light,138,153,61,32,25,2
+Linked Mail,Medium,158,172,74,26,25,3
+Tigulated Mail,Heavy,176,190,86,36,25,3
+Mesh Armor,Medium,198,213,92,45,25,3
+Cuirass,Light,188,202,65,50,25,3
+Russet Armor,Medium,225,243,97,30,25,3
+Templar Coat,Heavy,252,274,118,60,25,3
+Sharktooth Armor,Medium,242,258,103,48,22,3
+Embossed Plate,Medium,282,303,125,55,24,4
+Mage Plate,Light,225,261,55,60,25,3
+Chaos Armor,Heavy,315,342,140,70,25,4
+Ornate Plate,Medium,417,450,170,60,25,4
+Dusk Shroud,Light,361,467,77,20,49,4
+Wyrmhide,Light,364,470,84,24,50,4
+Scarab Husk,Light,369,474,95,28,51,4
+Wire Fleece,Light,375,481,111,32,53,4
+Diamond Mail,Medium,383,489,131,26,54,4
+Loricated Mail,Heavy,390,496,149,36,55,4
+Boneweave,Medium,399,505,158,45,47,4
+Great Hauberk,Light,395,501,118,50,56,4
+Balrog Skin,Medium,410,517,165,30,57,4
+Hellforge Plate,Heavy,421,530,196,60,59,4
+Kraken Shell,Medium,417,523,174,48,61,4
+Lacquered Plate,Medium,433,541,208,55,62,4
+Archon Plate,Light,410,524,103,60,63,4
+Shadow Plate,Heavy,446,557,230,70,64,4
+Sacred Armor,Medium,487,600,232,60,66,4
